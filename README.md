@@ -36,7 +36,7 @@ Built with **Node.js**, **Express**, and **SQLite**, it uses a simple file-based
 ### Installation & Setup
 1. Clone the repository:
    ```bash
-   git clone https://your-repository-url.git
+   git clone https://github.com/deepalisachan04/2201640100126.git
    cd url-shortener-api
 
 2. Install dependencies:
